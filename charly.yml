@@ -132,22 +132,11 @@ charly:
                       # The published key FILE (charly.gpg — fingerprint
                       # 978DFF11A951A830F7ADA2D4062B073E9D1BAE2E): fetched via curl +
                       # pacman-key --add by the unified pac install body. Deterministic
-                      # and keyserver-free, matching deb/ubuntu/fedora/alpine — a VM
+                      # and keyserver-free, matching deb/ubuntu/fedora — a VM
                       # guest cannot always reach the keyservers the fingerprint form
                       # depends on.
                       key: "https://opencharly.github.io/charly-arch/charly.gpg"
                       siglevel: Required DatabaseOptional
-            alpine:
-                package:
-                    # NOT bumped with the other four: charly-alpine still serves
-                    # 2026.268.1917 (its last publish packaged that release), so this
-                    # literal is the served one. It moves when charly-alpine is
-                    # republished — see the pin-block comment above.
-                    - charly
-                repo:
-                    - name: charly
-                      url: "https://opencharly.github.io/charly-alpine/amd64/"
-                      key: "https://opencharly.github.io/charly-alpine/charly.rsa.pub"
         plan:
             - check: charly version prints a CalVer build stamp on stdout
               exit_status: 0
