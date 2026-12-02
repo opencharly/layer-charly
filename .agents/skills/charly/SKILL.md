@@ -32,8 +32,8 @@ skips the copy.
 
 The `charly` candy installs the binary from the **published per-distro package
 repos** (charly-{arch,fedora,ubuntu,debian}) via the `distro:`
-`package:` + `repo:` entries above — the native package manager (apk add /
-pacman -S / dnf install / apt install) pulls the release binary + its OS deps.
+`package:` + `repo:` entries above — the native package manager
+(pacman -S / dnf install / apt install) pulls the release binary + its OS deps.
 The metadata those repos build from is NOT declared here: it is
 `opencharly/charly`'s `packaging/charly.yml`, published as the
 `charly-candy-charly.yml` release asset (`charly generate-packages`,
