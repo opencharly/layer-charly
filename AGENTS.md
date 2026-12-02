@@ -41,11 +41,12 @@ Canonical files:
 - Edit the `charly:` candy entity AND the `charly-skill:` skill entity in
   `charly.yml` together. The skill is the projected usage source, so an install
   or behaviour change not mirrored in the skill leaves the corpus stale.
-- The per-distro `package:` literals are the version pins that bust the install
-  layer. Bump them (and only them) to the version the distro repos serve; the
-  packaging metadata itself belongs to `opencharly/charly`'s
-  `packaging/charly.yml` (the `charly-candy-charly.yml` release asset), never to
-  this repo.
+- The per-distro `package:` lists hold package NAMES only (`charly`), never a
+  version: each charly-* repo serves one rotating version, so a pinned version
+  breaks every composing box at the next release (#15, #17, #28). An image freezes
+  the charly its build installed; a newer charly is a rebuild. The packaging
+  metadata itself belongs to `opencharly/charly`'s `packaging/charly.yml` (the
+  `charly-candy-charly.yml` release asset), never to this repo.
 - Behaviour claims go in `plan:` as observable `check:` steps.
 
 ## Landing

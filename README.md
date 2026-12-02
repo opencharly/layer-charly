@@ -23,9 +23,9 @@ demand (`EnsureCharlyInDeployVenue`).
 | Packaging metadata | none here — the published package's metadata is owned by `opencharly/charly` (`packaging/charly.yml`, shipped as the `charly-candy-charly.yml` release asset the per-distro repos consume) |
 | Service / port | none of its own |
 
-The per-distro installs are pinned to an exact released charly so the install
-RUN text carries the version — a version bump invalidates exactly this layer
-while every layer above stays cached.
+Each distro installs `charly` by name from its own charly-* repo; an image carries
+the charly that repo served when the image was built, and a rebuild picks up a newer
+one.
 
 ## How to use it
 
