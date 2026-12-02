@@ -5,7 +5,7 @@ The full charly toolchain for OpenCharly deployments.
 The `charly` candy is the single canonical layer that places the on-`$PATH`
 `charly` CLI — plus its composed VM, encrypted-storage, and console-relay stack —
 into an image. It installs the **published per-distro package** (from the
-charly-{arch,fedora,ubuntu,debian,openwrt} repos) and composes the
+charly-{arch,fedora,ubuntu,debian} repos) and composes the
 `virtualization` (QEMU/libvirt), `gocryptfs`, and `socat` layers, so a
 deployment that bakes this layer has a persistent, fully-featured `charly` inside
 it. Bake it where the image needs the toolchain — the `charly-mcp` server, the
