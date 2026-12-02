@@ -5,7 +5,7 @@ The full charly toolchain for OpenCharly deployments.
 The `charly` candy is the single canonical layer that places the on-`$PATH`
 `charly` CLI — plus its composed VM, encrypted-storage, and console-relay stack —
 into an image. It installs the **published per-distro package** (from the
-charly-{alpine,arch,fedora,ubuntu,debian,openwrt} repos) and composes the
+charly-{arch,fedora,ubuntu,debian,openwrt} repos) and composes the
 `virtualization` (QEMU/libvirt), `gocryptfs`, and `socat` layers, so a
 deployment that bakes this layer has a persistent, fully-featured `charly` inside
 it. Bake it where the image needs the toolchain — the `charly-mcp` server, the
@@ -23,9 +23,9 @@ demand (`EnsureCharlyInDeployVenue`).
 | Packaging metadata | none here — the published package's metadata is owned by `opencharly/charly` (`packaging/charly.yml`, shipped as the `charly-candy-charly.yml` release asset the per-distro repos consume) |
 | Service / port | none of its own |
 
-The per-distro installs are pinned to an exact released charly so the install
-RUN text carries the version — a version bump invalidates exactly this layer
-while every layer above stays cached.
+Each distro installs `charly` by name from its own charly-* repo; an image carries
+the charly that repo served when the image was built, and a rebuild picks up a newer
+one.
 
 ## How to use it
 
