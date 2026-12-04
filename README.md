@@ -51,7 +51,7 @@ charly doctor
 - `charly.yml` — the candy manifest: the `charly:` candy entity (composed
   `candy:` deps, per-distro `package:`/`repo:` pins, and `plan:` checks) and the
   embedded `charly-skill:` entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
