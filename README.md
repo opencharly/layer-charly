@@ -19,7 +19,7 @@ demand (`EnsureCharlyInDeployVenue`).
 |---|---|
 | Layer / candy | `charly` |
 | Binary | `/usr/bin/charly` (native package) |
-| Composes | `pod-virtualization`, `layer-gocryptfs`, `layer-socat` |
+| Composes | `pod-virtualization/candy/virtualization`, `layer-gocryptfs`, `layer-socat` |
 | Packaging metadata | none here — the published package's metadata is owned by `opencharly/charly` (`packaging/charly.yml`, shipped as the `charly-candy-charly.yml` release asset the per-distro repos consume) |
 | Service / port | none of its own |
 
